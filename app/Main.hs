@@ -1,5 +1,8 @@
 module Main(main) where
+import qualified Day1
 import qualified Day2
 
 main :: IO ()
-main = Day2.main
+main = do
+ Day1.main
+ Day2.main

@@ -71,7 +71,9 @@ runPuzzles a = do
     print $ puzzle2 a'
 
 main :: IO ()
-main = maybe (error "Invalid color sequence") runPuzzles
+main = do
+    putStrLn "----------------- Day 2 -----------------"
+    maybe (error "Invalid color sequence") runPuzzles
      . parseColors
      . Prelude.filter (not . isSpace)
      =<< readFile "./data/day2-puzzle1.txt"
