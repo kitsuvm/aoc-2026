@@ -1,0 +1,19 @@
+cabal-version:      3.14
+name:               aoc2026
+version:            0.1.0.0
+license:            MIT
+license-file:       LICENSE.txt
+author:             KitsuVM
+maintainer:         contact@kitsuvm.com
+build-type:         Simple
+
+common warnings
+    ghc-options: -Wall
+
+executable aoc2026
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Day1
+    build-depends:    base ^>=4.20.2.0
+    hs-source-dirs:   app
+    default-language: GHC2024
